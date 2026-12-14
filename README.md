@@ -242,11 +242,11 @@ python -m src.access.endpoint_client status         # endpoint: allowlist [], 18
 python -m src.lab.supervisor status                 # web, orders-api, cache, worker, vpn-gateway: ok
 python -m src.common.check_llms --agents            # every agent's model chain answers (rules still work without)
 ```
-![Adminstrator PowerShell](assets/T1)
+![Adminstrator PowerShell](assets/T1.png)
 
-![Lab Services and Service Now agents](assets/T23)
+![Lab Services and Service Now agents](assets/T23.png)
 
-![IT Help portal](assets/T4)
+![IT Help portal](assets/T4.png)
 
 
 ### Step 1 - The employee asks for access (IT Help portal, as employee01)
@@ -299,7 +299,7 @@ As employee01, restart Chrome: github.com now opens. Add `--reject` to the secon
 4. Check: `python -m src.lab.supervisor status` shows vpn-gateway `ok`, and
    `python -m src.access.cli trace INC00100xx` shows every agent step with its model and latency.
 
-![VPN Diagnosis](assets/VPN)
+![VPN Diagnosis](assets/VPN.png)
 
 ### Step 5 - Monitoring finds outages by itself (as Karthikeya)
 ```powershell
@@ -349,7 +349,11 @@ worker's expiry sweep.
 
 ### Project Demo
 
-https://github.com/user-attachments/assets/82d6f22a-a251-4f69-a10c-03622891edcf
+## Project Demo
+
+<video src="https://github.com/user-attachments/assets/82d6f22a-a251-4f69-a10c-03622891edcf" controls width="100%">
+</video>
+
 ---------------------------------------------------------------------------------------------------------------
 
 ## Command reference
