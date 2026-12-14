@@ -242,6 +242,12 @@ python -m src.access.endpoint_client status         # endpoint: allowlist [], 18
 python -m src.lab.supervisor status                 # web, orders-api, cache, worker, vpn-gateway: ok
 python -m src.common.check_llms --agents            # every agent's model chain answers (rules still work without)
 ```
+![Adminstrator PowerShell](assets/T1)
+
+![Lab Services and Service Now agents](assets/T23)
+
+![IT Help portal](assets/T4)
+
 
 ### Step 1 - The employee asks for access (IT Help portal, as employee01)
 1. **Switch user** to employee01: Start → your account picture → employee01. Do **not** sign out of Karthikeya;
@@ -293,6 +299,8 @@ As employee01, restart Chrome: github.com now opens. Add `--reject` to the secon
 4. Check: `python -m src.lab.supervisor status` shows vpn-gateway `ok`, and
    `python -m src.access.cli trace INC00100xx` shows every agent step with its model and latency.
 
+![VPN Diagnosis](assets/VPN)
+
 ### Step 5 - Monitoring finds outages by itself (as Karthikeya)
 ```powershell
 python -m src.lab.faults inject dns_failure          # stale DNS record on the gateway
@@ -339,6 +347,9 @@ worker's expiry sweep.
 - `powershell -ExecutionPolicy Bypass -File scripts\demo_incident.ps1 -Fault dns_failure -AutoApprove`: one
   monitored fault end to end.
 
+### Project Demo
+
+https://github.com/user-attachments/assets/82d6f22a-a251-4f69-a10c-03622891edcf
 ---------------------------------------------------------------------------------------------------------------
 
 ## Command reference
